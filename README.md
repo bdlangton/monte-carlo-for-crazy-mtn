@@ -2,8 +2,9 @@
 
 Run simulations to calculate your odds of getting into the lottery. See my
 [Hardrock](https://github.com/bdlangton/monte-carlo-for-hardrock),
-[Western States](https://github.com/bdlangton/monte-carlo-for-western-states) and
-[High Lonesome](https://github.com/bdlangton/monte-carlo-for-high-lonesome) simulations.
+[Western States](https://github.com/bdlangton/monte-carlo-for-western-states),
+[High Lonesome](https://github.com/bdlangton/monte-carlo-for-high-lonesome) and
+[Bear](https://github.com/bdlangton/monte-carlo-for-bear) simulations.
 
 This only covers the lottery spots. Charity entries are separate from the
 veteran and never spots. Board picks come out of the veteran and never spots, and
